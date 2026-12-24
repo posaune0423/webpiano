@@ -31,7 +31,7 @@ describe("runtime contract", () => {
       dependencies: Record<string, string>
     }
 
-    expect(packageJson.dependencies["@next/third-parties"]).toBe("16.3.2")
+    expect(packageJson.dependencies["@next/third-parties"]).toBe("16.5.3")
   })
 
   test("keeps development on Turbopack and production on webpack", () => {

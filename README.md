@@ -14,9 +14,9 @@ Keyboard mapping:
 
 ## Stack
 
-- Next.js 16.3.2, React 19.2.8, TypeScript 5.9.3, React Compiler
+- Next.js 16.5.3, React 19.2.9, TypeScript 5.9.3, React Compiler
 - Bun 1.4.0, Tailwind CSS 4.3.3, shadcn Base UI (`base-nova`)
-- Serwist 9.5.12, OpenNext Cloudflare 1.20.2, Wrangler 4.125.0
+- Serwist 9.5.12, OpenNext Cloudflare 1.21.2, Wrangler 4.176.0
 - tRPC 11.18.0, TanStack Query 5.102.4, Valibot 1.4.2
 - WebRTC DataChannel, Cloudflare Durable Objects, Cloudflare Realtime TURN
 - Oxlint, Oxfmt, Lefthook, Knip, Bun Test, Testing Library, Happy DOM, Playwright
